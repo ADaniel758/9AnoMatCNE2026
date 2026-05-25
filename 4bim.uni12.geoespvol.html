@@ -1,0 +1,43 @@
+<!-- ========== 4bim.uni12.geoespvol.html ========== -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidade 12 – Geometria espacial e volumes</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-azul: #373e7c; --laranja: #e67925; --verde: #127459; --amarelo: #f4c01a;
+            --cinza-gelo: #f1fbfb; --branco: #ffffff; --texto-escuro: #2c3e50; --sombra: 0 8px 30px rgba(0,0,0,0.08);
+            --b4: #7b1fa2; --transicao: all 0.3s ease;
+        }
+        .dark-mode {
+            --primary-azul: #1a1a2e; --cinza-gelo: #2c2c3a; --branco: #2a2a3c; --texto-escuro: #e0e0e0;
+            --sombra: 0 8px 30px rgba(0,0,0,0.5); background: #12121f; color: #e0e0e0;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Segoe UI',sans-serif; background:var(--cinza-gelo); color:var(--texto-escuro); line-height:1.7; transition:background 0.5s, color 0.5s; display:flex; flex-direction:column; min-height:100vh; }
+        @keyframes fadeInUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+        .animate-on-scroll { animation: fadeInUp 0.8s ease forwards; opacity:0; }
+        header { background:linear-gradient(135deg, #7b1fa2, #4a0072); color:white; padding:1.5rem 2rem; box-shadow:0 6px 25px rgba(0,0,0,0.3); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; z-index:10; }
+        .logo-container { display:flex; align-items:center; gap:1.5rem; }
+        .logo-container svg { width:180px; height:auto; filter:drop-shadow(0 2px 6px rgba(0,0,0,0.3)); }
+        .school-title h1 { font-family:'Georgia',serif; font-size:1.8rem; }
+        .theme-toggle { background:rgba(255,255,255,0.15); border:2px solid var(--amarelo); color:white; padding:0.5rem 1rem; border-radius:30px; cursor:pointer; font-weight:bold; display:flex; align-items:center; gap:0.5rem; transition:var(--transicao); }
+        .theme-toggle:hover { background:var(--amarelo); color:#1a1a2e; }
+        nav.main-nav { background:var(--branco); padding:0.8rem 2rem; box-shadow:var(--sombra); display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; transition:var(--transicao); }
+        nav.main-nav a { text-decoration:none; color:var(--primary-azul); font-weight:600; padding:0.5rem 1rem; border-radius:25px; transition:var(--transicao); }
+        nav.main-nav a:hover { background:var(--laranja); color:white; }
+        .container { max-width:900px; margin:2rem auto; padding:0 1.5rem; }
+        .card { background:var(--branco); border-radius:25px; padding:2.5rem; margin:2rem 0; box-shadow:var(--sombra); transition:var(--transicao); }
+        .card:hover { transform:translateY(-5px); box-shadow:0 15px 40px rgba(0,0,0,0.15); }
+        .card h2 { color:#7b1fa2; border-bottom:3px solid var(--amarelo); display:inline-block; padding-bottom:0.3rem; margin-bottom:1.5rem; }
+        .unit-objectives { background:#fef9e7; border-left:6px solid var(--amarelo); padding:1.5rem; margin:1.5rem 0; border-radius:0 12px 12px 0; }
+        .topic-pill { background:var(--cinza-gelo); padding:0.4rem 1rem; border-radius:20px; display:inline-block; margin:0.3rem; }
+        .bncc-tag { background:#eef; color:var(--primary-azul); padding:0.2rem 0.6rem; border-radius:12px; font-size:0.8rem; margin:0.2rem; display:inline-block; font-weight:600; }
+        .btn { display:inline-block; padding:0.7rem 1.8rem; background:var(--amarelo); color:#1a1a2e; text-decoration:none; font-weight:bold; border-radius:30px; margin:0.5rem; transition:var(--transicao); }
+        .btn:hover { background:#e0a800; transform:scale(1.05); }
+        footer { background:var(--primary-azul); color:#ccc; text-align:center; padding:2rem; margin-top:auto; }
+        footer span { color:var(--amarelo); }
+        .dark-mode .card, .dark-mode nav.main-nav {
